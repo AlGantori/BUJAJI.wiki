@@ -17,3 +17,8 @@ Welcome to the BUJAJI wiki!
 ### Bow and Arrow choke
 ![image](http://i.ytimg.com/vi/_YlRhaFXVNs/sddefault.jpg)
 - https://www.youtube.com/shorts/_YlRhaFXVNs
+
+
+### 3 ways to handle frames
+![image](http://i.ytimg.com/vi/8XYjTnbW7IU/sddefault.jpg)
+- https://www.youtube.com/shorts/8XYjTnbW7IU
