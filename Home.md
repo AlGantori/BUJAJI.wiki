@@ -9,3 +9,7 @@ Welcome to the BUJAJI wiki!
 ### Close guard sweep to arm bar submit
 ![image](http://i.ytimg.com/vi/Q7G4GM2DPPI/sddefault.jpg)
 - https://www.youtube.com/shorts/Q7G4GM2DPPI
+
+### Bow and Arrow choke
+![image](http://i.ytimg.com/vi/_YlRhaFXVNs/sddefault.jpg)
+- https://www.youtube.com/shorts/_YlRhaFXVNs
