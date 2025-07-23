@@ -1,5 +1,9 @@
 Welcome to the BUJAJI wiki!
 
+### Arm transition to tarikoplata?
+![image](http://i.ytimg.com/vi/el6gGMcncJk/sddefault.jpg)
+- https://www.youtube.com/shorts/el6gGMcncJk
+
 ### Submit from side-controlled instead of escape
 ![image](http://i.ytimg.com/vi/_96AOrTXgTQ/sddefault.jpg)
 - https://www.youtube.com/shorts/_96AOrTXgTQ
